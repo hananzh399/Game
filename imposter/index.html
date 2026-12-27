@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imposter Party</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <a href="../index.html" aria-label="PartyPlay home">🏠</a>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ur">اردو</option></select>
+  <button id="theme" aria-label="Light or dark theme">🌓</button>
+  <button id="music" aria-label="Music on or off">🎵</button>
+  <button id="mute" aria-label="Sound on or off">🔊</button>
+  <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume">
+</header>
+<main id="app">Loading…</main>
+<div id="stage" hidden></div>
+<script src="js/audio.js"></script><script src="js/reveal.js"></script><script src="js/game.js"></script>
+</body></html>
