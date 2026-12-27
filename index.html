@@ -1,149 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>PartyPlay</title>
-  <link rel="icon" href="assets/logo.svg">
-  <link rel="stylesheet" href="css/style.css">
-</head>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imposter Party</title><link rel="stylesheet" href="style.css"></head>
 <body>
-  <main id="app">
-    <!-- Each screen is a .screen section; app.js shows one at a time -->
-    <section class="screen" id="screen-home">
-      <header class="topbar">
-        <button class="icon-btn" type="button" data-go="settings" aria-label="Settings">⚙️</button>
-      </header>
-      <div class="hero">
-        <img src="assets/logo.svg" alt="" width="110" height="110">
-        <h1 class="logo" tabindex="-1"><span>Party</span><span>Play</span></h1>
-        <p>One phone. 2 to 10 friends. Pass it around.</p>
-      </div>
-      <button class="btn" type="button" data-go="games">Play Games</button>
-      <button class="chip" type="button" id="btn-resume" data-go="" hidden></button>
-      <p class="error" id="load-error" role="alert"></p>
-      <h2>The games</h2>
-      <ul class="games"></ul>
-      <section class="howto">
-        <h2>How to Play</h2>
-        <ol>
-          <li>Pick a game and add your players.</li>
-          <li>Choose the number of rounds.</li>
-          <li>Pass the phone when asked. No peeking!</li>
-          <li>The highest score wins.</li>
-        </ol>
-      </section>
-    </section>
-
-    <section class="screen" id="screen-games">
-      <header class="topbar"><button class="icon-btn back" type="button" aria-label="Back">←</button></header>
-      <h2 tabindex="-1">Choose a game</h2>
-      <ul class="games"></ul>
-    </section>
-
-    <section class="screen" id="screen-game">
-      <header class="topbar"><button class="icon-btn back" type="button" aria-label="Back">←</button></header>
-      <div class="banner" id="game-banner">
-        <span id="game-emoji" aria-hidden="true"></span>
-        <h2 id="game-name" tabindex="-1"></h2>
-        <p id="game-players"></p>
-      </div>
-      <p id="game-rules"></p>
-      <button class="btn" type="button" id="btn-setup">Set up players</button>
-    </section>
-
-    <section class="screen" id="screen-setup">
-      <header class="topbar"><button class="icon-btn back" type="button" aria-label="Back">←</button></header>
-      <h2 tabindex="-1">Who’s playing?</h2>
-      <p class="note" id="setup-info"></p>
-      <form id="add-form" class="name-row" novalidate>
-        <input type="text" id="new-name" maxlength="16" placeholder="Player name" aria-label="New player name" autocomplete="off" enterkeyhint="done">
-        <button class="small-btn" type="submit" id="btn-add">Add</button>
-      </form>
-      <p class="error" id="add-error" role="alert"></p>
-      <ol id="player-list"></ol>
-      <div class="row">
-        <span>Rounds</span>
-        <div class="stepper">
-          <button class="icon-btn" type="button" id="rounds-down" aria-label="Fewer rounds">−</button>
-          <output id="rounds" aria-live="polite"></output>
-          <button class="icon-btn" type="button" id="rounds-up" aria-label="More rounds">+</button>
-        </div>
-      </div>
-      <div id="memory-options">
-        <label class="row">Difficulty
-          <select id="level">
-            <option value="easy">Easy: 6 words</option>
-            <option value="medium" selected>Medium: 10 words</option>
-            <option value="hard">Hard: 15 words</option>
-          </select>
-        </label>
-        <label class="row">Viewing time
-          <select id="seconds">
-            <option value="10">10 seconds</option>
-            <option value="20" selected>20 seconds</option>
-            <option value="30">30 seconds</option>
-            <option value="45">45 seconds</option>
-            <option value="60">60 seconds</option>
-          </select>
-        </label>
-      </div>
-      <label class="row" id="draw-options">Drawing time
-        <select id="draw-seconds">
-          <option value="60">60 seconds</option>
-          <option value="90" selected>90 seconds</option>
-          <option value="120">120 seconds</option>
-        </select>
-      </label>
-      <label class="row" id="talk-options">Explaining time
-        <select id="talk-seconds">
-          <option value="30">30 seconds</option>
-          <option value="60" selected>60 seconds</option>
-          <option value="90">90 seconds</option>
-        </select>
-      </label>
-      <p class="error" id="start-error" role="alert"></p>
-      <button class="btn" type="button" id="btn-start">Start Game</button>
-    </section>
-
-    <section class="screen" id="screen-memory">
-      <div id="memory-body"></div>
-    </section>
-
-    <section class="screen" id="screen-draw">
-      <div class="game-body" id="draw-body"></div>
-    </section>
-
-    <section class="screen" id="screen-dontsay">
-      <div class="game-body" id="dontsay-body"></div>
-    </section>
-
-    <section class="screen" id="screen-rather">
-      <div class="game-body" id="rather-body"></div>
-    </section>
-
-    <section class="screen" id="screen-roulette">
-      <div class="game-body" id="roulette-body"></div>
-    </section>
-
-    <section class="screen" id="screen-settings">
-      <header class="topbar"><button class="icon-btn back" type="button" aria-label="Back">←</button></header>
-      <h2 tabindex="-1">Settings</h2>
-      <label class="row">Sound effects <input type="checkbox" role="switch" id="set-sound"></label>
-      <label class="row">Dark theme <input type="checkbox" role="switch" id="set-dark"></label>
-      <h2>Game records</h2>
-      <ul class="facts" id="records"></ul>
-      <button class="chip" type="button" id="btn-clear">Clear records</button>
-    </section>
-  </main>
-
-  <script src="js/utils.js"></script>
-  <script src="js/content.js"></script>
-  <script src="js/memory.js"></script>
-  <script src="js/draw.js"></script>
-  <script src="js/dontsay.js"></script>
-  <script src="js/rather.js"></script>
-  <script src="js/roulette.js"></script>
-  <script src="js/app.js"></script>
-</body>
-</html>
+<header>
+  <a href="../index.html" aria-label="PartyPlay home">🏠</a>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ur">اردو</option></select>
+  <button id="theme" aria-label="Light or dark theme">🌓</button>
+  <button id="music" aria-label="Music on or off">🎵</button>
+  <button id="mute" aria-label="Sound on or off">🔊</button>
+  <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Volume">
+</header>
+<main id="app">Loading…</main>
+<div id="stage" hidden></div>
+<script src="js/audio.js"></script><script src="js/reveal.js"></script><script src="js/game.js"></script>
+</body></html>
