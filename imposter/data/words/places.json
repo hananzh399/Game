@@ -1,0 +1,10 @@
+{"category":{"en": "Places", "ur": "مقامات"},"words":[
+{"id": "places-001", "en": "School", "ur": "اسکول", "similar": {"en": "College", "ur": "کالج"}, "difficulty": 1},
+{"id": "places-002", "en": "Hospital", "ur": "ہسپتال", "similar": {"en": "Clinic", "ur": "کلینک"}, "difficulty": 1},
+{"id": "places-003", "en": "Mosque", "ur": "مسجد", "similar": {"en": "Shrine", "ur": "مزار"}, "difficulty": 1},
+{"id": "places-004", "en": "Market", "ur": "بازار", "similar": {"en": "Shop", "ur": "دکان"}, "difficulty": 1},
+{"id": "places-005", "en": "Park", "ur": "پارک", "similar": {"en": "Garden", "ur": "باغ"}, "difficulty": 1},
+{"id": "places-006", "en": "Library", "ur": "کتب خانہ", "similar": {"en": "Bookshop", "ur": "کتابوں کی دکان"}, "difficulty": 2},
+{"id": "places-007", "en": "Fort", "ur": "قلعہ", "similar": {"en": "Palace", "ur": "محل"}, "difficulty": 2},
+{"id": "places-008", "en": "Museum", "ur": "عجائب گھر", "similar": {"en": "Zoo", "ur": "چڑیا گھر"}, "difficulty": 2}
+]}

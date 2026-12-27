@@ -1,0 +1,10 @@
+{"category":{"en": "Vehicles", "ur": "گاڑیاں"},"words":[
+{"id": "vehicles-001", "en": "Car", "ur": "کار", "similar": {"en": "Jeep", "ur": "جیپ"}, "difficulty": 1},
+{"id": "vehicles-002", "en": "Bicycle", "ur": "سائیکل", "similar": {"en": "Motorcycle", "ur": "موٹر سائیکل"}, "difficulty": 1},
+{"id": "vehicles-003", "en": "Bus", "ur": "بس", "similar": {"en": "Truck", "ur": "ٹرک"}, "difficulty": 1},
+{"id": "vehicles-004", "en": "Aeroplane", "ur": "ہوائی جہاز", "similar": {"en": "Helicopter", "ur": "ہیلی کاپٹر"}, "difficulty": 1},
+{"id": "vehicles-005", "en": "Ship", "ur": "بحری جہاز", "similar": {"en": "Boat", "ur": "کشتی"}, "difficulty": 1},
+{"id": "vehicles-006", "en": "Train", "ur": "ریل گاڑی", "similar": {"en": "Tram", "ur": "ٹرام"}, "difficulty": 2},
+{"id": "vehicles-007", "en": "Rickshaw", "ur": "رکشہ", "similar": {"en": "Horse cart", "ur": "تانگہ"}, "difficulty": 2},
+{"id": "vehicles-008", "en": "Submarine", "ur": "آبدوز", "similar": {"en": "Rocket", "ur": "راکٹ"}, "difficulty": 3}
+]}

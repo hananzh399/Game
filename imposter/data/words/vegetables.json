@@ -1,0 +1,9 @@
+{"category":{"en": "Vegetables", "ur": "سبزیاں"},"words":[
+{"id": "vegetables-001", "en": "Potato", "ur": "آلو", "similar": {"en": "Sweet potato", "ur": "شکرقندی"}, "difficulty": 1},
+{"id": "vegetables-002", "en": "Tomato", "ur": "ٹماٹر", "similar": {"en": "Onion", "ur": "پیاز"}, "difficulty": 1},
+{"id": "vegetables-003", "en": "Carrot", "ur": "گاجر", "similar": {"en": "Radish", "ur": "مولی"}, "difficulty": 1},
+{"id": "vegetables-004", "en": "Cabbage", "ur": "بند گوبھی", "similar": {"en": "Cauliflower", "ur": "پھول گوبھی"}, "difficulty": 2},
+{"id": "vegetables-005", "en": "Spinach", "ur": "پالک", "similar": {"en": "Mustard greens", "ur": "سرسوں کا ساگ"}, "difficulty": 2},
+{"id": "vegetables-006", "en": "Okra", "ur": "بھنڈی", "similar": {"en": "Green chilli", "ur": "ہری مرچ"}, "difficulty": 2},
+{"id": "vegetables-007", "en": "Turnip", "ur": "شلجم", "similar": {"en": "Beetroot", "ur": "چقندر"}, "difficulty": 3}
+]}

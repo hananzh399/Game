@@ -1,0 +1,10 @@
+{"category":{"en": "Fruits", "ur": "پھل"},"words":[
+{"id": "fruits-001", "en": "Mango", "ur": "آم", "similar": {"en": "Papaya", "ur": "پپیتا"}, "difficulty": 1},
+{"id": "fruits-002", "en": "Apple", "ur": "سیب", "similar": {"en": "Pear", "ur": "ناشپاتی"}, "difficulty": 1},
+{"id": "fruits-003", "en": "Orange", "ur": "مالٹا", "similar": {"en": "Lemon", "ur": "لیموں"}, "difficulty": 1},
+{"id": "fruits-004", "en": "Watermelon", "ur": "تربوز", "similar": {"en": "Melon", "ur": "خربوزہ"}, "difficulty": 1},
+{"id": "fruits-005", "en": "Peach", "ur": "آڑو", "similar": {"en": "Apricot", "ur": "خوبانی"}, "difficulty": 2},
+{"id": "fruits-006", "en": "Grapes", "ur": "انگور", "similar": {"en": "Cherry", "ur": "چیری"}, "difficulty": 1},
+{"id": "fruits-007", "en": "Pomegranate", "ur": "انار", "similar": {"en": "Guava", "ur": "امرود"}, "difficulty": 2},
+{"id": "fruits-008", "en": "Fig", "ur": "انجیر", "similar": {"en": "Date", "ur": "کھجور"}, "difficulty": 3}
+]}

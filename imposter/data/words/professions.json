@@ -1,0 +1,10 @@
+{"category":{"en": "Professions", "ur": "پیشے"},"words":[
+{"id": "professions-001", "en": "Doctor", "ur": "ڈاکٹر", "similar": {"en": "Nurse", "ur": "نرس"}, "difficulty": 1},
+{"id": "professions-002", "en": "Teacher", "ur": "استاد", "similar": {"en": "Principal", "ur": "پرنسپل"}, "difficulty": 1},
+{"id": "professions-003", "en": "Farmer", "ur": "کسان", "similar": {"en": "Gardener", "ur": "مالی"}, "difficulty": 1},
+{"id": "professions-004", "en": "Tailor", "ur": "درزی", "similar": {"en": "Cobbler", "ur": "موچی"}, "difficulty": 2},
+{"id": "professions-005", "en": "Carpenter", "ur": "بڑھئی", "similar": {"en": "Blacksmith", "ur": "لوہار"}, "difficulty": 2},
+{"id": "professions-006", "en": "Lawyer", "ur": "وکیل", "similar": {"en": "Judge", "ur": "جج"}, "difficulty": 2},
+{"id": "professions-007", "en": "Pilot", "ur": "پائلٹ", "similar": {"en": "Driver", "ur": "ڈرائیور"}, "difficulty": 1},
+{"id": "professions-008", "en": "Goldsmith", "ur": "سنار", "similar": {"en": "Jeweller", "ur": "جوہری"}, "difficulty": 3}
+]}

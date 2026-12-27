@@ -1,0 +1,10 @@
+{"category":{"en": "Food and drinks", "ur": "کھانا اور مشروبات"},"words":[
+{"id": "food-001", "en": "Biryani", "ur": "بریانی", "similar": {"en": "Pulao", "ur": "پلاؤ"}, "difficulty": 1},
+{"id": "food-002", "en": "Bread", "ur": "روٹی", "similar": {"en": "Paratha", "ur": "پراٹھا"}, "difficulty": 1},
+{"id": "food-003", "en": "Tea", "ur": "چائے", "similar": {"en": "Coffee", "ur": "کافی"}, "difficulty": 1},
+{"id": "food-004", "en": "Milk", "ur": "دودھ", "similar": {"en": "Yogurt", "ur": "دہی"}, "difficulty": 1},
+{"id": "food-005", "en": "Samosa", "ur": "سموسہ", "similar": {"en": "Pakora", "ur": "پکوڑا"}, "difficulty": 1},
+{"id": "food-006", "en": "Jalebi", "ur": "جلیبی", "similar": {"en": "Gulab jamun", "ur": "گلاب جامن"}, "difficulty": 1},
+{"id": "food-007", "en": "Butter", "ur": "مکھن", "similar": {"en": "Cream", "ur": "ملائی"}, "difficulty": 2},
+{"id": "food-008", "en": "Halwa", "ur": "حلوہ", "similar": {"en": "Kheer", "ur": "کھیر"}, "difficulty": 2}
+]}

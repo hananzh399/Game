@@ -1,0 +1,10 @@
+{"category":{"en": "Household items", "ur": "گھریلو اشیاء"},"words":[
+{"id": "household-001", "en": "Chair", "ur": "کرسی", "similar": {"en": "Stool", "ur": "اسٹول"}, "difficulty": 1},
+{"id": "household-002", "en": "Bed", "ur": "بستر", "similar": {"en": "Sofa", "ur": "صوفہ"}, "difficulty": 1},
+{"id": "household-003", "en": "Spoon", "ur": "چمچ", "similar": {"en": "Fork", "ur": "کانٹا"}, "difficulty": 1},
+{"id": "household-004", "en": "Plate", "ur": "پلیٹ", "similar": {"en": "Bowl", "ur": "پیالہ"}, "difficulty": 1},
+{"id": "household-005", "en": "Pillow", "ur": "تکیہ", "similar": {"en": "Blanket", "ur": "کمبل"}, "difficulty": 1},
+{"id": "household-006", "en": "Mirror", "ur": "آئینہ", "similar": {"en": "Window", "ur": "کھڑکی"}, "difficulty": 2},
+{"id": "household-007", "en": "Broom", "ur": "جھاڑو", "similar": {"en": "Mop", "ur": "پوچا"}, "difficulty": 2},
+{"id": "household-008", "en": "Kettle", "ur": "کیتلی", "similar": {"en": "Saucepan", "ur": "دیگچی"}, "difficulty": 3}
+]}

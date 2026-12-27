@@ -1,0 +1,9 @@
+{"category":{"en": "Sports and games", "ur": "کھیل"},"words":[
+{"id": "sports-001", "en": "Cricket", "ur": "کرکٹ", "similar": {"en": "Baseball", "ur": "بیس بال"}, "difficulty": 1},
+{"id": "sports-002", "en": "Football", "ur": "فٹ بال", "similar": {"en": "Rugby", "ur": "رگبی"}, "difficulty": 1},
+{"id": "sports-003", "en": "Hockey", "ur": "ہاکی", "similar": {"en": "Polo", "ur": "پولو"}, "difficulty": 2},
+{"id": "sports-004", "en": "Tennis", "ur": "ٹینس", "similar": {"en": "Badminton", "ur": "بیڈمنٹن"}, "difficulty": 1},
+{"id": "sports-005", "en": "Chess", "ur": "شطرنج", "similar": {"en": "Draughts", "ur": "ڈرافٹس"}, "difficulty": 2},
+{"id": "sports-006", "en": "Wrestling", "ur": "پہلوانی", "similar": {"en": "Boxing", "ur": "باکسنگ"}, "difficulty": 2},
+{"id": "sports-007", "en": "Kite flying", "ur": "پتنگ بازی", "similar": {"en": "Marbles", "ur": "کنچے"}, "difficulty": 2}
+]}

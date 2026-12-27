@@ -1,0 +1,14 @@
+{"category":{"en": "Animals", "ur": "جانور"},"words":[
+{"id": "animals-001", "en": "Lion", "ur": "شیر", "similar": {"en": "Tiger", "ur": "باگھ"}, "difficulty": 1},
+{"id": "animals-002", "en": "Cat", "ur": "بلی", "similar": {"en": "Dog", "ur": "کتا"}, "difficulty": 1},
+{"id": "animals-003", "en": "Horse", "ur": "گھوڑا", "similar": {"en": "Donkey", "ur": "گدھا"}, "difficulty": 1},
+{"id": "animals-004", "en": "Goat", "ur": "بکری", "similar": {"en": "Sheep", "ur": "بھیڑ"}, "difficulty": 1},
+{"id": "animals-005", "en": "Elephant", "ur": "ہاتھی", "similar": {"en": "Rhinoceros", "ur": "گینڈا"}, "difficulty": 1},
+{"id": "animals-006", "en": "Monkey", "ur": "بندر", "similar": {"en": "Gorilla", "ur": "گوریلا"}, "difficulty": 1},
+{"id": "animals-007", "en": "Fox", "ur": "لومڑی", "similar": {"en": "Wolf", "ur": "بھیڑیا"}, "difficulty": 2},
+{"id": "animals-008", "en": "Camel", "ur": "اونٹ", "similar": {"en": "Giraffe", "ur": "زرافہ"}, "difficulty": 1},
+{"id": "animals-009", "en": "Rabbit", "ur": "خرگوش", "similar": {"en": "Squirrel", "ur": "گلہری"}, "difficulty": 2},
+{"id": "animals-010", "en": "Crocodile", "ur": "مگرمچھ", "similar": {"en": "Lizard", "ur": "چھپکلی"}, "difficulty": 2},
+{"id": "animals-011", "en": "Mongoose", "ur": "نیولا", "similar": {"en": "Snake", "ur": "سانپ"}, "difficulty": 3},
+{"id": "animals-012", "en": "Porcupine", "ur": "سیہی", "similar": {"en": "Hedgehog", "ur": "خارپشت"}, "difficulty": 3}
+]}

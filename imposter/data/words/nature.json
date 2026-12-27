@@ -1,0 +1,10 @@
+{"category":{"en": "Nature and space", "ur": "قدرت اور خلا"},"words":[
+{"id": "nature-001", "en": "Sun", "ur": "سورج", "similar": {"en": "Moon", "ur": "چاند"}, "difficulty": 1},
+{"id": "nature-002", "en": "River", "ur": "دریا", "similar": {"en": "Canal", "ur": "نہر"}, "difficulty": 1},
+{"id": "nature-003", "en": "Mountain", "ur": "پہاڑ", "similar": {"en": "Hill", "ur": "پہاڑی"}, "difficulty": 1},
+{"id": "nature-004", "en": "Rain", "ur": "بارش", "similar": {"en": "Snow", "ur": "برف باری"}, "difficulty": 1},
+{"id": "nature-005", "en": "Sea", "ur": "سمندر", "similar": {"en": "Lake", "ur": "جھیل"}, "difficulty": 1},
+{"id": "nature-006", "en": "Cloud", "ur": "بادل", "similar": {"en": "Fog", "ur": "دھند"}, "difficulty": 2},
+{"id": "nature-007", "en": "Desert", "ur": "صحرا", "similar": {"en": "Forest", "ur": "جنگل"}, "difficulty": 2},
+{"id": "nature-008", "en": "Comet", "ur": "دم دار ستارہ", "similar": {"en": "Meteor", "ur": "شہابِ ثاقب"}, "difficulty": 3}
+]}
