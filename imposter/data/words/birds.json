@@ -1,0 +1,10 @@
+{"category":{"en": "Birds", "ur": "پرندے"},"words":[
+{"id": "birds-001", "en": "Parrot", "ur": "طوطا", "similar": {"en": "Myna", "ur": "مینا"}, "difficulty": 1},
+{"id": "birds-002", "en": "Crow", "ur": "کوا", "similar": {"en": "Raven", "ur": "پہاڑی کوا"}, "difficulty": 1},
+{"id": "birds-003", "en": "Pigeon", "ur": "کبوتر", "similar": {"en": "Dove", "ur": "فاختہ"}, "difficulty": 1},
+{"id": "birds-004", "en": "Eagle", "ur": "عقاب", "similar": {"en": "Falcon", "ur": "شاہین"}, "difficulty": 2},
+{"id": "birds-005", "en": "Peacock", "ur": "مور", "similar": {"en": "Turkey", "ur": "فیل مرغ"}, "difficulty": 1},
+{"id": "birds-006", "en": "Duck", "ur": "بطخ", "similar": {"en": "Swan", "ur": "ہنس"}, "difficulty": 1},
+{"id": "birds-007", "en": "Sparrow", "ur": "چڑیا", "similar": {"en": "Nightingale", "ur": "بلبل"}, "difficulty": 2},
+{"id": "birds-008", "en": "Owl", "ur": "الو", "similar": {"en": "Bat", "ur": "چمگادڑ"}, "difficulty": 2}
+]}
